@@ -1,0 +1,1 @@
+Kravspecifikationen hittas [här](https://github.com/1dv430/jp222px-project/blob/master/Kravspecifikation.pdf)
