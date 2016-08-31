@@ -15,6 +15,9 @@ Starta kommandotolken i operativsystemet. Navigera sedan till Angular.js projekt
 ### Testfixturer
 Testfixturer används för att simulera data som skickas ifrån backend. Dessa hittas [här](https://github.com/1dv430/jp222px-project/blob/master/BookingSystemFrontEnd/BookingSystem/karma_test_includes/TestHelper.js) som definierade JSON variabler.   
 
+### Testresultat
+Resultaten ifrån ovan beskriva tester hittas i [Testraporten](https://github.com/johnnypesola/BookingSystem1.0/wiki/Testrapport)
+
 # Backend: .NET C# (Microsoft IIS & SQL Server) 
 
 ### Testmiljö
@@ -22,3 +25,6 @@ Testerna utfördes i Visual Studio 2013 med tilläggsprogrammet JetBrains DotCov
 
 ### Tillvägagångsätt
 Testerna för täckningsgrad utförds manuellt. Dotcover har en funktion som känner av vilken kod som exekveras vid användning av backenden. I och med detta kan Angular.js frontenden användas för testning av funktionalitet av backend och täckningsgrad, vilket valt att göras i detta projekt för att spara tid.
+
+### Testresultat
+Resultaten ifrån ovan beskriva tester hittas i [Testraporten](https://github.com/johnnypesola/BookingSystem1.0/wiki/Testrapport)
